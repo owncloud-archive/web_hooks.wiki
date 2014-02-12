@@ -1,4 +1,3 @@
-
 # Basic implementation approach
 
 ownCloud will implement a mechanism to allow a publish/subscribe concept for certain events which happen within the ownCloud operation.
@@ -10,9 +9,11 @@ The subscriber can differentiate various events using the http-header **X-ownClo
 # Supported events including data model
 ## Event: Quota
 topic url: owncloud://quota
+
 access: only the admin group can subscribe to this event
 
 topic url: owncloud://quota/:user
+
 access: only the user requested in the topic can subscribe to this event
 
 ```json
@@ -28,9 +29,11 @@ Within the ownCloud configuration multiple barriers to trigger that event can be
 
 ## Event: File and Folder Change
 topic url: owncloud://filesystem-change
+
 access: only the admin group can subscribe to this event
 
 topic url: owncloud://filesystem-change/:user
+
 access: only the user requested in the topic can subscribe to this event
 
 ```json
