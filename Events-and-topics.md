@@ -32,7 +32,7 @@ Within the `config.php` add following barriers to trigger a notification when on
 ```php
 $CONFIG = [
     /* ... */
-    'web_hook' => [ 90, 95 ],
+    'webhook_barriers' => [ 90, 95 ],
     /* ... */
 ];
 ```
