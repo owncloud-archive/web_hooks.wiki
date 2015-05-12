@@ -27,6 +27,16 @@ access: only the user requested in the topic can subscribe to this event
 
 Within the ownCloud configuration multiple barriers to trigger that event can be defined
 
+Within the `config.php` add following barriers to trigger a notification when one of these barriers is passed. It's the percentage (0-100) of the quota. In this example a notification is triggered once 90% and 95% is passed.
+
+```php
+$CONFIG = [
+    /* ... */
+    'web_hook' => [ 90, 95 ],
+    /* ... */
+];
+```
+
 ## Event: File and Folder Change
 topic url: owncloud://filesystem-change
 
